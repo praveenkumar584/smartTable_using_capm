@@ -1,0 +1,11 @@
+product_id,product_name,Category,SupplierID,QuantityPerUnit,UnitPrice,UnitsInStock,Discontinued,Description,CurrencyCode
+1,Wireless Mouse,Electronics,SUP101,1 Unit,599,120,No,Ergonomic wireless mouse with USB receiver,INR
+2,Laptop Backpack,Accessories,SUP102,1 Unit,1499,75,No,Waterproof backpack suitable for 15-inch laptops,INR
+3,Bluetooth Speaker,Electronics,SUP103,1 Unit,1299,50,No,Portable Bluetooth speaker with enhanced bass,INR
+4,Office Chair,Furniture,SUP104,1 Unit,4200,30,No,Ergonomic chair with adjustable height and lumbar support,INR
+5,Desk Lamp,Home & Office,SUP105,1 Unit,899,40,No,LED desk lamp with adjustable brightness,INR
+6,USB-C Charger,Electronics,SUP106,1 Unit,699,200,No,Fast charging Type-C charger 25W,INR
+7,Keyboard Wireless,Electronics,SUP107,1 Unit,799,110,No,Slim wireless keyboard with silent keys,INR
+8,Notebook Paper,Stationery,SUP108,5 Pack,250,300,No,A5 size ruled notebooks set,INR
+9,Gaming Headset,Electronics,SUP109,1 Unit,1999,65,No,Surround sound gaming headset with mic,INR
+10,Water Bottle,Accessories,SUP110,1 Unit,350,150,No,Stainless steel insulated water bottle,INR

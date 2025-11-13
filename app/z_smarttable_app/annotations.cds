@@ -1,0 +1,1 @@
+using productService as service from '../../srv/productService';

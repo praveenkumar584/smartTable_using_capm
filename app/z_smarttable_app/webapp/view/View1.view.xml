@@ -1,0 +1,18 @@
+<mvc:View xmlns:m="sap.m"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns:smartTable="sap.ui.comp.smarttable"
+   xmlns:smartFilterBar="sap.ui.comp.smartfilterbar"
+  xmlns:core="sap.ui.core"
+  controllerName="zsmarttableapp.controller.View1">
+   <m:Page id="_IDGenPage1">
+   <m:content>
+    <m:VBox id="_IDGenVBox">
+    <smartTable:SmartTable id="SmartTableProducts" entitySet="Products" tableType="ResponsiveTable"
+        smartFilterId="SmartFilterBarProducts" header="Products" enableAutoBinding="true"
+        initiallyVisibleFields="product_id,product_name,Category,SupplierID,UnitPrice,QuantityPerUnit,
+        UnitPrice,UnitsInStock,Discontinued,Description,CurrencyCode">
+    </smartTable:SmartTable>
+    </m:VBox>
+    </m:content>
+</m:Page>
+</mvc:View>
